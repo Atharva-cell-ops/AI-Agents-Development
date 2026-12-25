@@ -1,13 +1,27 @@
 def create_state(user_request, max_steps=5):
     return {
+        "tasks": [],
+        "current_tasks": None,
         "user_request": user_request,
         "current_step": 0,
         "max_steps": max_steps,
         "actions": [],
         "observations": [],
+        "result": [],
         "Final_answer": None,
     }
 
+def add_task(state, task):
+    state['tasks'].append({
+        "task": task,
+        "status": "pending"
+    })
+
+def complete_task(state, task):
+    for item in state['tasks']:
+        if item['task'] == task:
+            item['status'] = "completed"
+            return 
 
 def add_action(state, action):
     state["actions"].append(action)
@@ -22,6 +36,15 @@ def record_observation(state, action, observation):
         }
     )
 
+def add_result(state, result):
+    state['result'].append(result)
+
+def get_pending_tasks(state):
+    return[
+        item["task"]
+        for item in state["tasks"]
+        if item["status"] == "pending"
+    ]
 
 def increment_step(state):
     state["current_step"] += 1
@@ -48,3 +71,6 @@ def format_history(state):
             f"Step {item['step']}: Action={item['action']} -> Observation={item['observation']}"
         )
     return "\n".join(lines)
+
+
+
