@@ -1,0 +1,11 @@
+Machine Learning Overview
+
+Machine Learning (ML) is a subfield of artificial intelligence that enables computer systems to learn patterns from data and improve their performance on a task without being explicitly programmed with fixed rules.
+
+Types of Machine Learning
+1. Supervised Learning: Models learn from labeled training data to predict outcomes, such as classification (spam detection) and regression (house price prediction).
+2. Unsupervised Learning: Models discover hidden patterns or groupings in unlabeled data, such as clustering (customer segmentation) and dimensionality reduction.
+3. Reinforcement Learning: An agent learns to make sequential decisions by interacting with an environment and receiving rewards or penalties.
+
+Common Workflow and Tools
+A typical ML workflow includes data collection, data cleaning and feature engineering, splitting data into training and test sets, model training, evaluation (using metrics like accuracy, precision, recall, or RMSE), and deployment. Popular Python libraries for machine learning include scikit-learn, XGBoost, TensorFlow, and PyTorch.

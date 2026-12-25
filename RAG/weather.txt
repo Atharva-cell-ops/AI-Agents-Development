@@ -1,0 +1,12 @@
+Weather Overview
+
+Weather refers to the short-term atmospheric conditions at a specific place and time, including temperature, humidity, precipitation, cloudiness, visibility, atmospheric pressure, and wind. Unlike climate, which describes average weather patterns over 30 years or more, weather can change from hour to hour and day to day.
+
+Key Elements of Weather
+1. Temperature: How hot or cold the air is, commonly measured in degrees Celsius (°C) or Fahrenheit (°F) with a thermometer.
+2. Atmospheric Pressure: The weight of the air above a location, measured with a barometer; falling pressure often signals incoming storms, while rising pressure usually brings clearer skies.
+3. Humidity and Precipitation: Humidity is the amount of water vapor in the air, and precipitation includes rain, snow, sleet, and hail formed when moisture condenses.
+4. Wind: Air movement caused by differences in atmospheric pressure, measured in speed (anemometer) and direction (wind vane).
+
+Weather Forecasting
+Meteorologists collect observations from weather stations, satellites, radar, and weather balloons, then run numerical weather prediction models on supercomputers to forecast upcoming conditions and issue severe weather alerts.

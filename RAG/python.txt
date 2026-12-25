@@ -1,0 +1,9 @@
+Python Overview
+
+Python is a high-level, interpreted programming language created by Guido van Rossum and first released in 1991. Its design philosophy emphasizes code readability through clean syntax and significant indentation.
+
+Key Features
+Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including procedural, object-oriented, and functional programming. Python comes with a large standard library, often described as having "batteries included" for tasks such as file I/O, networking, regular expressions, and JSON handling.
+
+Common Uses and Ecosystem
+Python is widely used in web development (with frameworks such as Django and FastAPI), data science and machine learning (with NumPy, pandas, scikit-learn, and PyTorch), automation and scripting, and AI agent development. Packages are commonly managed using pip and isolated in virtual environments such as venv.
