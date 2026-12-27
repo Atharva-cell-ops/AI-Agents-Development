@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 
-sys.path.append(str(Path(__file__).resolve().parent.parent))
+sys.path.append(str(Path(__file__).resolve().parent.parent / "07_AI_Agent" / "agent"))
 
 from task_planner import decompose_task
 from planner import planner

@@ -25,7 +25,7 @@ def read_text_file(filename):
     """Read a text file from the workspace RAG folder or a given path."""
     path = Path(filename)
     if not path.exists():
-        rag_path = Path("RAG") / filename
+        rag_path = Path(__file__).resolve().parent.parent / "05_RAG" / filename
         if rag_path.exists():
             path = rag_path
         else:

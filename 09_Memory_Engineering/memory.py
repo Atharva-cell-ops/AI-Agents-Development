@@ -1,9 +1,10 @@
 import json
+from pathlib import Path
 import sqlite3
 import numpy as np 
 from openai import OpenAI
 
-DATABASE = "memory.db"
+DATABASE = str(Path(__file__).resolve().parent / "memory.db")
 
 embedding_client = OpenAI(
     base_url="http://localhost:11434/v1",
@@ -26,6 +27,12 @@ def create_database():
 
     connection.commit()
     connection.close()
+
+def search_semantic_memories(fact):
+    connection = sqlite3.connect(DATABASE)
+    cursor = connection.cursor()
+
+    embedding = create_embedding(fact)
 
 def create_embedding(text):
     response = embedding_client.embeddings.create(

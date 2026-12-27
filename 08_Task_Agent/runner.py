@@ -1,7 +1,13 @@
 import asyncio
+from pathlib import Path
+import sys
 
-from mcp_client import(
-    connect, 
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT_DIR / "07_AI_Agent"))
+sys.path.append(str(ROOT_DIR / "06_MCP_Server"))
+
+from mcp_client import (
+    connect,
     disconnect,
     discover_tools
 )
