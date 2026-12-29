@@ -12,10 +12,11 @@ __pycache__/
 .env
 .env.*
 
-# Local SQLite databases
+# Local SQLite & vector databases
 *.db
 *.sqlite
 *.sqlite3
+chroma_db/
 
 # Editor & OS files
 .vscode/

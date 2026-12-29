@@ -15,7 +15,7 @@ Step-by-step Python projects learning LLMs, tools, RAG, MCP servers, AI agents, 
 | `07_AI_Agent/` | Planner/executor/loop agent architecture with shared state |
 | `08_Task_Agent/` | Task decomposition planner (`task_planner.py`) and runner |
 | `09_Memory_Engineering/` | Self-contained agent with SQLite semantic memory (`memory.db`) and memory extractor |
-| `10_Advanced_Rag/` | Chunking (`chunker.py`), embeddings (`embedding.py`), semantic & hybrid search (`Retriever.py`), and LLM reranking (`Reranking.py`) |
+| `10_Advanced_Rag/` | Chunking, embeddings, semantic & hybrid search, reranking, Chroma vector store, answer generation, evaluation, and interactive CLI (`main.py`) |
 
 ## Quick Run Commands
 
@@ -52,8 +52,9 @@ cd 04_Day5_File_Tools; ..\.venv\Scripts\python.exe assistant.py
 # Memory Engineering Agent (SQLite semantic memory)
 .\.venv\Scripts\python.exe 09_Memory_Engineering\runner.py
 
-# Advanced RAG - Chunking, Semantic/Hybrid Search & Reranking
+# Advanced RAG - Chunking, Semantic/Hybrid Search, Reranking & Chroma CLI
 .\.venv\Scripts\python.exe 10_Advanced_Rag\test_rag.py
+.\.venv\Scripts\python.exe 10_Advanced_Rag\main.py
 ```
 
 ## Notes
