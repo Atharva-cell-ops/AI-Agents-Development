@@ -16,6 +16,7 @@ Step-by-step Python projects learning LLMs, tools, RAG, MCP servers, AI agents, 
 | `08_Task_Agent/` | Task decomposition planner (`task_planner.py`) and runner |
 | `09_Memory_Engineering/` | Self-contained agent with SQLite semantic memory (`memory.db`) and memory extractor |
 | `10_Advanced_Rag/` | Chunking, embeddings, semantic & hybrid search, reranking, Chroma vector store, answer generation, evaluation, and interactive CLI (`main.py`) |
+| `Weather MCP Server/` | Multi-server FastMCP weather server (`server.py` with tool & prompt), client (`mcp_client.py`), registry (`mcp_manager.py`), prompt/resource demo (`resource_demo.py`), state (`state.py`), schema-aware planner (`planner.py`), executor (`executor.py`), loop (`loop.py`), and runner (`runner.py`) |
 
 ## Quick Run Commands
 
@@ -55,6 +56,9 @@ cd 04_Day5_File_Tools; ..\.venv\Scripts\python.exe assistant.py
 # Advanced RAG - Chunking, Semantic/Hybrid Search, Reranking & Chroma CLI
 .\.venv\Scripts\python.exe 10_Advanced_Rag\test_rag.py
 .\.venv\Scripts\python.exe 10_Advanced_Rag\main.py
+
+# Weather MCP Server (uses memory/answer helpers from 09_Memory_Engineering)
+$env:PYTHONPATH="09_Memory_Engineering"; .\.venv\Scripts\python.exe "Weather MCP Server\runner.py"
 ```
 
 ## Notes
